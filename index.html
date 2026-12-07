@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Au P'tit Sainghin · Restaurant, viandes maturées à Sainghin-en-Mélantois</title>
+<meta name="description" content="Restaurant de cuisine française et de viandes maturées à Sainghin-en-Mélantois, par le chef Vincent Sauvage. 253 rue du Maréchal Leclerc. Réservation en ligne ou au 03 20 79 52 39.">
+<meta name="theme-color" content="#6E1F28">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Au P'tit Sainghin">
+<meta property="og:title" content="Au P'tit Sainghin · Viandes maturées à Sainghin-en-Mélantois">
+<meta property="og:description" content="Cuisine française et viandes maturées. Réservation en ligne ou au 03 20 79 52 39.">
+<meta property="og:image" content="salle.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%236E1F28%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2740%27%20font-weight%3D%27bold%27%20text-anchor%3D%27middle%27%20fill%3D%27%23E0BF78%27%3EP%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Au P'tit Sainghin","description":"Cuisine française et viandes maturées, par le chef Vincent Sauvage.","image":"salle.webp","servesCuisine":["Française","Viandes maturées"],"telephone":"+33320795239","priceRange":"30–40 €","address":{"@type":"PostalAddress","streetAddress":"253 rue du Maréchal Leclerc","postalCode":"59262","addressLocality":"Sainghin-en-Mélantois","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"12:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"19:00","closes":"21:45"}],"sameAs":["https://www.facebook.com/auptitsainghin/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1E8D6; --bg2:#E8DCC3; --card:#F8F2E6; --ink:#2E2017; --muted:#665244;
+  --wine:#6E1F28; --wine-h:#541720; --on-wine:#F8F0E0; --brass:#A98236; --brass-text:#795A1C; --line:#CDBB97;
+  --dark:#241A14; --on-dark:#F1E8D6; --shadow:rgba(60,40,20,.18);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#1B130F; --bg2:#241A14; --card:#2B1F18; --ink:#F1E8D6; --muted:#C4B39C;
+  --wine:#8E2C37; --wine-h:#A43642; --on-wine:#FBF3E4; --brass:#C9A45A; --brass-text:#D9B56B; --line:#4A382B;
+  --dark:#120C09; --on-dark:#F1E8D6; --shadow:rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 1.06rem/1.7 Spectral,Georgia,serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:1rem}
+h3{font-size:1.3rem;margin-bottom:.4rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+.label{font:700 .74rem/1.4 Archivo,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.kicker{color:var(--brass-text);margin-bottom:.8rem;display:block}
+section{padding:clamp(64px,9vw,104px) 0}
+.alt{background:var(--bg2)}
+.center{text-align:center}
+.lead{color:var(--muted);max-width:60ch}
+.center .lead{margin-inline:auto}
+.btn{display:inline-block;padding:.95rem 1.5rem;border:1px solid transparent;border-radius:2px;text-decoration:none;text-align:center;transition:background .2s,color .2s;cursor:pointer;font-family:inherit}
+.btn-wine{background:var(--wine);color:var(--on-wine)}
+.btn-wine:hover{background:var(--wine-h)}
+.btn-ghost{border-color:currentColor;background:transparent;color:inherit}
+.btn-ghost:hover{background:rgba(169,130,54,.2)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--wine);color:var(--on-wine);padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:72px}
+.logo{font:600 1.35rem Fraunces,Georgia,serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo em{color:var(--brass-text);font-weight:400}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;color:var(--muted)}
+nav a:hover{border-color:var(--brass);color:var(--ink)}
+.bar .btn{padding:.65rem 1.1rem}
+.icon{background:none;border:1px solid var(--line);color:var(--ink);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.05rem;flex:none}
+.icon:hover{border-color:var(--brass)}
+#menu{display:none}
+@media(max-width:940px){
+  #menu{display:block}
+  nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px 16px 16px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px var(--shadow)}
+  nav.open{display:flex}
+  nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:0;color:#F8F0E0}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(105deg,rgba(16,11,8,.92) 0%,rgba(16,11,8,.74) 45%,rgba(16,11,8,.42) 100%)}
+.hero .in{position:relative;padding:clamp(80px,12vw,132px) 0 clamp(64px,9vw,100px)}
+.hero .kicker{color:#E0BF78}
+.hero h1{font-size:clamp(2.9rem,9vw,5.6rem);letter-spacing:-.01em;margin-bottom:1.2rem}
+.hero .tag{font-size:clamp(1.15rem,2.6vw,1.5rem);font-style:italic;max-width:34ch;color:#EADFCB}
+.hero .txt{max-width:54ch;margin-top:1rem;color:#DFD3BC}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:2rem}
+.hero .btn-ghost{color:#F1E8D6}
+.hero .btn-ghost:hover{background:#F1E8D6;color:#241D18}
+.meta{margin-top:2.2rem;display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center;font:500 .85rem Archivo,sans-serif;color:#D8CCB4}
+.meta b{color:#F8F0E0}
+.stars{color:#E0BF78;letter-spacing:2px}
+.open-now{display:inline-flex;align-items:center;gap:8px;font:700 .72rem Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:rgba(0,0,0,.35);border:1px solid rgba(224,191,120,.5);padding:6px 12px;border-radius:99px;margin-bottom:1.4rem}
+.dot{width:8px;height:8px;border-radius:50%;background:#888}
+.dot.on{background:#6fcf7f}.dot.off{background:#d96b6b}
+
+/* maison */
+.house{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,56px);align-items:start}
+.house p{color:var(--muted);margin-bottom:1rem}
+.sign{font:italic 400 1.35rem Fraunces,serif;color:var(--wine)}
+:root[data-theme="dark"] .sign{color:#E07A86}
+.house img{width:100%;height:340px;object-fit:cover;border:1px solid var(--line);margin-bottom:20px;box-shadow:0 16px 36px -22px var(--shadow)}
+.facts{background:var(--card);border:1px solid var(--line);padding:24px;box-shadow:0 10px 30px -20px var(--shadow)}
+.facts ul{list-style:none}
+.facts li{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;font-size:.98rem}
+.facts li:last-child{border:0}
+.facts li span:first-child{color:var(--muted)}
+.facts li span:last-child{font:600 .88rem Archivo,sans-serif;text-align:right}
+
+/* chiffres */
+.figures{background:var(--dark);color:var(--on-dark);padding:48px 0}
+.figures .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.num{font:600 clamp(2.1rem,5vw,3.1rem)/1 Fraunces,serif;color:#E0BF78}
+.lab{font:600 .68rem Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;opacity:.78}
+
+/* carte */
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:2.2rem}
+.dish{background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px -22px var(--shadow)}
+.dish img{width:100%;height:210px;object-fit:cover}
+.dish div{padding:22px 24px 26px}
+.dish p{color:var(--muted);font-size:.98rem}
+.note{margin-top:1.8rem;font-style:italic;color:var(--muted);text-align:center}
+.note b{color:var(--wine);font-style:normal}
+:root[data-theme="dark"] .note b{color:#E07A86}
+
+/* galerie */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px;margin-top:2.2rem}
+.gitem{padding:0;border:1px solid var(--line);cursor:zoom-in;overflow:hidden;background:var(--bg2);display:block}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.gitem:hover img{transform:scale(1.06)}
+.gitem.wide{grid-column:span 2}
+.gitem.tall{grid-row:span 2}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(10,8,6,.94);display:flex;align-items:center;justify-content:center;padding:24px}
+.lightbox img{max-width:100%;max-height:86vh;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lb-btn{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;cursor:pointer;width:46px;height:46px;border-radius:50%;font-size:1.6rem;line-height:1}
+.lb-btn:hover{background:rgba(255,255,255,.22)}
+#lbClose{top:14px;right:16px}
+#lbPrev{left:14px;top:50%}
+#lbNext{right:14px;top:50%}
+#lbCap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ddd;font:500 .85rem Archivo,sans-serif;padding:0 60px}
+
+/* avis */
+.rate{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:760px;margin:2.2rem auto 0}
+.rcard{background:var(--card);border:1px solid var(--line);padding:28px;text-align:center;box-shadow:0 10px 30px -24px var(--shadow)}
+.rcard .big{font:600 3rem/1 Fraunces,serif;color:var(--wine)}
+:root[data-theme="dark"] .rcard .big{color:#E07A86}
+.rcard .stars{color:var(--brass);margin:6px 0 10px;display:block}
+.rcard p{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+
+/* infos */
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,56px);align-items:start}
+.row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.row:last-of-type{border:0}
+.row svg{color:var(--brass-text);flex:none;margin-top:4px}
+.row .k{font:700 .66rem Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.row a{color:var(--wine);text-decoration:none;border-bottom:1px solid var(--line)}
+:root[data-theme="dark"] .row a{color:#E07A86}
+.copybtn{font:600 .62rem Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:transparent;border:1px solid var(--line);color:var(--muted);padding:3px 8px;cursor:pointer;margin-left:8px;vertical-align:middle}
+.copybtn:hover{border-color:var(--brass);color:var(--brass-text)}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font:500 .88rem Archivo,sans-serif}
+tr.closed td:last-child{color:var(--wine)}
+tr.today td{font-weight:700}
+tr.today td:first-child::before{content:"● ";color:var(--brass);font-size:.7em}
+.map{margin-top:1.6rem;border:1px solid var(--line);background:var(--card);aspect-ratio:16/10;position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center}
+.map small{color:var(--muted);max-width:34ch;line-height:1.4}
+
+/* réservation */
+.reserve{background:var(--dark);color:var(--on-dark)}
+.reserve .wrap{max-width:780px}
+.reserve .kicker{color:#E0BF78}
+.reserve .lead{color:rgba(241,232,214,.78)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:2rem}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font:600 .66rem Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:rgba(241,232,214,.82)}
+input,select,textarea{font:inherit;font-size:1rem;color:#F1E8D6;background:rgba(241,232,214,.08);border:1px solid rgba(241,232,214,.3);border-radius:2px;padding:12px 13px;width:100%;color-scheme:dark}
+input:focus,select:focus,textarea:focus{outline:2px solid #E0BF78;outline-offset:1px}
+select option{color:#111;background:#fff}
+textarea{resize:vertical;min-height:78px}
+.svc-note{grid-column:1/-1;font-size:.92rem;min-height:1.3em;color:#E0BF78}
+.submit-row{grid-column:1/-1;display:flex;flex-direction:column;gap:12px;margin-top:4px}
+.submit-row .btn{width:100%}
+.form-foot{text-align:center;font-size:.9rem;color:rgba(241,232,214,.75)}
+.form-foot a{color:#E0BF78}
+.err{color:#ff9a9a;font-size:.82rem}
+.recap{background:rgba(241,232,214,.08);border:1px solid #E0BF78;padding:24px}
+.recap h3{color:#E0BF78}
+.recap dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:14px 0 18px}
+.recap dt{font:600 .66rem Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.recap dd{margin:0}
+.recap .phone{font:600 1.7rem Fraunces,serif;color:#E0BF78;display:block;margin:6px 0;text-decoration:none}
+.recap .copybtn{font:700 .74rem Archivo,sans-serif;letter-spacing:.14em;padding:.85rem 1.3rem;border:0;color:var(--on-wine);background:var(--wine);margin:0}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px;margin-right:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* pied */
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:44px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:center}
+.flinks{display:flex;gap:20px;flex-wrap:wrap}
+.flinks a{font:600 .68rem Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+.flinks a:hover{color:var(--wine)}
+.legal{width:100%;border-top:1px solid var(--line);padding-top:16px;font-size:.84rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.legal a{color:var(--muted)}
+
+/* barre d'appel mobile */
+.callbar{display:none}
+@media(max-width:820px){
+  .house,.infos{grid-template-columns:1fr}
+  .figures .wrap{grid-template-columns:repeat(2,1fr);gap:30px 20px}
+  .menu,.rate,form{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .gitem.wide{grid-column:span 2}
+  .bar .btn{display:none}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--wine);color:var(--on-wine);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .callbar a{flex:1;text-align:center;text-decoration:none;padding:15px 8px;font:700 .74rem Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .callbar a+a{border-left:1px solid rgba(255,255,255,.3)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#accueil">Au P'tit <em>Sainghin</em></a>
+    <nav id="nav" aria-label="Navigation principale">
+      <a class="label" href="#maison">La maison</a>
+      <a class="label" href="#carte">La carte</a>
+      <a class="label" href="#galerie">Galerie</a>
+      <a class="label" href="#avis">Avis</a>
+      <a class="label" href="#infos">Infos</a>
+    </nav>
+    <button class="icon" id="theme" type="button" aria-label="Changer le thème">☾</button>
+    <button class="icon" id="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <a class="btn btn-wine label" href="#reserver">Réserver</a>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="hero" id="accueil">
+    <img src="salle.webp" width="1000" height="562" alt="Salle du restaurant Au P'tit Sainghin, mur de briques et tables dressées" fetchpriority="high">
+    <div class="shade"></div>
+    <div class="wrap in">
+      <div class="open-now" id="openNow" aria-live="polite"><span class="dot"></span><span id="openTxt">Horaires</span></div>
+      <span class="label kicker">Restaurant français · Sainghin-en-Mélantois</span>
+      <h1>Au P'tit Sainghin</h1>
+      <p class="tag">Cuisine française &amp; viandes maturées, au jour le jour.</p>
+      <p class="txt">Depuis 35 ans, le chef Vincent Sauvage met le meilleur de la cuisine française au service d'une table chaleureuse, à la croisée du rustique et du post-industriel. Belles pièces de bœuf maturées, produits du marché et vins de domaines et châteaux méconnus.</p>
+      <div class="cta">
+        <a class="btn btn-wine label" href="#reserver">Réserver une table</a>
+        <a class="btn btn-ghost label" href="#maison">Découvrir la maison</a>
+      </div>
+      <div class="meta">
+        <span><span class="stars" aria-hidden="true">★★★★★</span> <b>4,6–5/5</b> · Google &amp; Tripadvisor</span>
+        <span><b>253</b> rue du Maréchal Leclerc</span>
+        <a href="tel:+33320795239" style="text-decoration:none"><b>03 20 79 52 39</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="maison">
+    <div class="wrap house">
+      <div>
+        <span class="label kicker">La maison</span>
+        <h2>35 ans de cuisine française, une même exigence</h2>
+        <p>À la table du P'tit Sainghin, on cuisine comme on reçoit : simplement, mais avec un vrai métier. Vincent Sauvage a passé trente-cinq ans derrière les fourneaux, et cela se sent dans chaque assiette : une cuisson juste, une sauce réduite avec patience, un produit bien choisi.</p>
+        <p>La spécialité de la maison, ce sont les viandes maturées : des pièces de bœuf travaillées avec soin, tranchées et servies avec leurs sauces. À côté, une carte du marché qui change au fil des arrivages, et une cave qui met en avant des domaines et châteaux encore peu connus.</p>
+        <p>Le cadre, entre pierre rustique et esprit post-industriel, invite à prendre son temps. On vient de Lille et des environs pour une table qui a gardé le goût d'avant, sans artifice.</p>
+        <p class="sign">Vincent Sauvage, chef</p>
+      </div>
+      <div>
+        <img src="cave.webp" width="720" height="960" loading="lazy" alt="Salle du restaurant et cave à vins en bouteilles sur présentoir en bois">
+        <aside class="facts" aria-label="En bref">
+          <span class="label kicker">En bref</span>
+          <ul>
+            <li><span>Cuisine</span><span>Française, du marché</span></li>
+            <li><span>Spécialité</span><span>Viandes maturées</span></li>
+            <li><span>Prix moyen</span><span>30–40 €</span></li>
+            <li><span>Cave</span><span>Domaines &amp; châteaux méconnus</span></li>
+            <li><span>Réservation</span><span>Recommandée</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="figures">
+    <div class="wrap">
+      <div><div class="num">35</div><div class="lab">Ans d'expérience</div></div>
+      <div><div class="num">30–40 €</div><div class="lab">Prix moyen</div></div>
+      <div><div class="num">4,6★</div><div class="lab">82 avis Tripadvisor</div></div>
+      <div><div class="num">1,6 k</div><div class="lab">Abonnés Facebook</div></div>
+    </div>
+  </div>
+
+  <section id="carte">
+    <div class="wrap">
+      <span class="label kicker">La carte</span>
+      <h2>Du bœuf maturé, et la cuisine du marché</h2>
+      <p class="lead">La carte évolue selon les saisons et les arrivages. Voici ce qui fait la réputation de la maison.</p>
+      <div class="menu">
+        <article class="dish"><img src="planche.webp" width="382" height="510" loading="lazy" alt="Côte de bœuf maturée tranchée sur une planche, avec deux sauces"><div><h3>Côte de bœuf maturée</h3><p>Une belle pièce travaillée en maturation, tranchée et servie sur planche avec ses sauces.</p></div></article>
+        <article class="dish"><img src="steak-frites.webp" width="680" height="340" loading="lazy" alt="Pièce de bœuf, sauce, frites maison et salade"><div><h3>Pièce de bœuf, sauce &amp; frites maison</h3><p>Le classique de la maison : viande maturée, sauce au choix, frites et salade.</p></div></article>
+        <article class="dish"><img src="volaille.webp" width="680" height="382" loading="lazy" alt="Volaille en sauce crème servie avec des frites et de la salade"><div><h3>Volaille, sauce crème</h3><p>Une cuisine de tradition, généreuse, servie dans sa petite poêle.</p></div></article>
+        <article class="dish"><img src="cafe-gourmand.webp" width="680" height="510" loading="lazy" alt="Café gourmand : crème, chocolat chaud et part de tarte"><div><h3>Café gourmand</h3><p>Pour finir en douceur : un café, des petites gourmandises et une part de tarte.</p></div></article>
+      </div>
+      <p class="note">La carte change selon le marché : <b>appelez-nous au 03 20 79 52 39</b> pour connaître les suggestions du jour.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="galerie">
+    <div class="wrap center">
+      <span class="label kicker">La table</span>
+      <h2>Un aperçu de la maison</h2>
+      <p class="lead">La salle, la cave, le bar et les assiettes de Vincent Sauvage. Cliquez pour agrandir.</p>
+      <div class="grid" style="text-align:left">
+        <button class="gitem tall" type="button"><img src="planche.webp" width="382" height="510" loading="lazy" alt="Bœuf maturé tranché sur planche"></button>
+        <button class="gitem wide" type="button"><img src="cafe-gourmand.webp" width="680" height="510" loading="lazy" alt="Café gourmand, desserts de la maison"></button>
+        <button class="gitem" type="button"><img src="maturation.webp" width="143" height="179" loading="lazy" alt="Cave de maturation des viandes"></button>
+        <button class="gitem" type="button"><img src="cote-de-boeuf.webp" width="143" height="143" loading="lazy" alt="Côte de bœuf maturée"></button>
+        <button class="gitem wide" type="button"><img src="steak-frites.webp" width="680" height="340" loading="lazy" alt="Pièce de bœuf, sauce et frites maison"></button>
+        <button class="gitem tall" type="button"><img src="salle-bar.webp" width="900" height="1199" loading="lazy" alt="Salle et bar du restaurant, lumière chaleureuse"></button>
+        <button class="gitem" type="button"><img src="volaille.webp" width="680" height="382" loading="lazy" alt="Volaille, sauce crème et frites"></button>
+        <button class="gitem wide" type="button"><img src="bar.webp" width="680" height="382" loading="lazy" alt="Coin bar aux étagères rouges, ambiance chaleureuse"></button>
+        <button class="gitem wide" type="button"><img src="salle.webp" width="1000" height="562" loading="lazy" alt="Salle aux murs de briques et tables dressées"></button>
+        <button class="gitem" type="button"><img src="cave.webp" width="720" height="960" loading="lazy" alt="Cave à vins du restaurant"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="wrap center">
+      <span class="label kicker">Ils en parlent</span>
+      <h2>Une table appréciée</h2>
+      <p class="lead">Note moyenne de 4,6 à 5/5 selon les plateformes. Lisez les avis directement à la source.</p>
+      <div class="rate">
+        <div class="rcard"><div class="big">4,6</div><span class="stars" aria-hidden="true">★★★★★</span><p>82 avis sur Tripadvisor</p><a class="btn btn-ghost label" target="_blank" rel="noopener" href="https://www.tripadvisor.fr/Search?q=Au%20P%27tit%20Sainghin%20Sainghin-en-M%C3%A9lantois">Lire les avis</a></div>
+        <div class="rcard"><div class="big">5/5</div><span class="stars" aria-hidden="true">★★★★★</span><p>Avis sur Google</p><a class="btn btn-ghost label" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Au+P%27tit+Sainghin+Sainghin-en-M%C3%A9lantois">Lire les avis</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="infos">
+    <div class="wrap infos">
+      <div>
+        <span class="label kicker">Nous trouver</span>
+        <h2>Infos pratiques</h2>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 10-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><div class="k">Adresse</div>253 rue du Maréchal Leclerc, 59262 Sainghin-en-Mélantois · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=253+rue+du+Mar%C3%A9chal+Leclerc%2C+59262+Sainghin-en-M%C3%A9lantois">Itinéraire</a></div>
+        </div>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5c0 9 6 15 15 15l1.5-3.5-4.5-2-2 2c-2.2-1.2-4.8-3.8-6-6l2-2-2-4.5L4 5z"/></svg>
+          <div><div class="k">Téléphone</div><a href="tel:+33320795239">03 20 79 52 39</a><button class="copybtn" type="button" data-copy="03 20 79 52 39">Copier</button></div>
+        </div>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 9h3V5h-3a4 4 0 00-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9z"/></svg>
+          <div><div class="k">Réseaux</div><a target="_blank" rel="noopener" href="https://www.facebook.com/auptitsainghin/">Facebook · Au P'tit Sainghin</a></div>
+        </div>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 10h18M7 3v3m10-3v3M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>
+          <div><div class="k">Réservation</div>Recommandée, surtout le vendredi soir · <a href="#reserver">Réserver en ligne</a></div>
+        </div>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=253%20rue%20du%20Mar%C3%A9chal%20Leclerc%2C%2059262%20Sainghin-en-M%C3%A9lantois&amp;output=embed">
+          <div class="load"><button class="btn btn-ghost label" id="mapBtn" type="button">Afficher la carte</button><small>Le chargement de la carte transmet des données à Google.</small></div>
+        </div>
+      </div>
+      <div>
+        <span class="label kicker">Horaires</span>
+        <h2>Quand venir</h2>
+        <table id="hours">
+          <tr data-day="1"><td>Lundi</td><td>12h – 14h</td></tr>
+          <tr data-day="2"><td>Mardi</td><td>12h – 14h</td></tr>
+          <tr data-day="3"><td>Mercredi</td><td>12h – 14h</td></tr>
+          <tr data-day="4"><td>Jeudi</td><td>12h – 14h</td></tr>
+          <tr data-day="5"><td>Vendredi</td><td>12h – 14h · 19h – 21h45</td></tr>
+          <tr data-day="6"><td>Samedi</td><td>12h – 14h</td></tr>
+          <tr data-day="0" class="closed"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+        <p style="font-size:.86rem;color:var(--muted);margin-top:14px;font-style:italic">Horaires indicatifs : pensez à confirmer par téléphone, notamment les jours fériés.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserve" id="reserver">
+    <div class="wrap center">
+      <span class="label kicker">Réserver</span>
+      <h2>Réservez votre table</h2>
+      <p class="lead">Préparez votre demande en quelques secondes. Vous obtenez un récapitulatif à confirmer par téléphone avec le restaurant.</p>
+      <form id="resa" novalidate style="text-align:left">
+        <div class="field"><label for="r-date">Date</label><input type="date" id="r-date" required></div>
+        <div class="field"><label for="r-service">Service</label>
+          <select id="r-service" required><option value="">Choisir…</option><option value="midi">Déjeuner (midi)</option><option value="soir">Dîner (soir)</option></select></div>
+        <div class="field"><label for="r-heure">Heure</label><select id="r-heure" required><option value="">Choisir une date d'abord</option></select></div>
+        <div class="field"><label for="r-couverts">Nombre de couverts</label>
+          <select id="r-couverts" required><option value="">Choisir…</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="9 et plus">9 et plus</option></select></div>
+        <div class="field"><label for="r-nom">Nom</label><input type="text" id="r-nom" autocomplete="name" required></div>
+        <div class="field"><label for="r-tel">Téléphone</label><input type="tel" id="r-tel" autocomplete="tel" required></div>
+        <div class="field full"><label for="r-msg">Message (allergies, occasion, poussette…)</label><textarea id="r-msg"></textarea></div>
+        <div class="svc-note" id="svcNote" aria-live="polite"></div>
+        <div class="submit-row">
+          <button type="submit" class="btn btn-wine label" id="sendBtn">Préparer ma demande</button>
+          <div class="form-foot">Ou réservez directement au <a href="tel:+33320795239">03&nbsp;20&nbsp;79&nbsp;52&nbsp;39</a></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#accueil">Au P'tit <em>Sainghin</em></a>
+    <nav class="flinks" aria-label="Pied de page" style="display:flex;position:static;padding:0;border:0;box-shadow:none;flex-direction:row;background:none">
+      <a href="#maison">La maison</a><a href="#carte">La carte</a><a href="#galerie">Galerie</a><a href="#avis">Avis</a><a href="#infos">Infos</a><a href="#reserver">Réserver</a>
+    </nav>
+    <div class="legal">
+      <span>253 rue du Maréchal Leclerc, 59262 Sainghin-en-Mélantois · 03 20 79 52 39</span>
+      <span>© <span id="year"></span> Au P'tit Sainghin · <a href="mentions-legales.html">Mentions légales</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Actions rapides"><a href="tel:+33320795239">Appeler</a><a href="#reserver">Réserver</a></div>
+
+<div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button class="lb-btn" id="lbClose" type="button" aria-label="Fermer">×</button>
+  <button class="lb-btn" id="lbPrev" type="button" aria-label="Photo précédente">‹</button>
+  <button class="lb-btn" id="lbNext" type="button" aria-label="Photo suivante">›</button>
+  <img id="lbImg" src="" alt="">
+  <div id="lbCap"></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var root=document.documentElement;
+  $("#year").textContent=new Date().getFullYear();
+
+  /* thème */
+  var tt=$("#theme");
+  function dark(){var t=root.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+  try{var sv=localStorage.getItem("ps-theme");if(sv)root.setAttribute("data-theme",sv)}catch(e){}
+  function paint(){tt.textContent=dark()?"☀":"☾"}
+  if(!root.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches)root.setAttribute("data-theme","dark");
+  paint();
+  tt.onclick=function(){var n=dark()?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("ps-theme",n)}catch(e){}paint()};
+
+  /* menu mobile */
+  var menu=$("#menu"),nav=$("#nav");
+  menu.onclick=function(){var o=nav.classList.toggle("open");menu.setAttribute("aria-expanded",o);menu.textContent=o?"✕":"☰"};
+  nav.addEventListener("click",function(e){if(e.target.tagName==="A"){nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰"}});
+
+  /* ouvert maintenant (heure de Paris) */
+  var P=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Paris",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(function(x){return[x.type,x.value]}));
+  var D={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[P.weekday],mins=+P.hour*60+ +P.minute;
+  var tr=$('#hours tr[data-day="'+D+'"]');if(tr)tr.classList.add("today");
+  var slots=D===0?[]:D===5?[[720,840],[1140,1305]]:[[720,840]];
+  var isOpen=slots.some(function(s){return mins>=s[0]&&mins<s[1]});
+  var dot=$("#openNow .dot"),txt=$("#openTxt");
+  if(D===0){dot.className="dot off";txt.textContent="Fermé le dimanche"}
+  else if(isOpen){dot.className="dot on";txt.textContent="Ouvert maintenant"}
+  else{dot.className="dot off";txt.textContent="Fermé actuellement"}
+
+  /* copier */
+  document.addEventListener("click",function(ev){
+    var b=ev.target.closest&&ev.target.closest(".copybtn");if(!b)return;
+    var old=b.textContent;function ok(){b.textContent="Copié ✓";setTimeout(function(){b.textContent=old},1500)}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(b.getAttribute("data-copy")).then(ok,ok);else ok();
+  });
+
+  /* carte au clic (RGPD) */
+  $("#mapBtn").onclick=function(){var m=$("#map"),f=document.createElement("iframe");f.src=m.dataset.src;f.title="Carte : Au P'tit Sainghin";f.loading="lazy";f.referrerPolicy="no-referrer-when-downgrade";m.innerHTML="";m.appendChild(f)};
+
+  /* lightbox */
+  var lb=$("#lb"),lbImg=$("#lbImg"),lbCap=$("#lbCap"),items=[].slice.call(document.querySelectorAll(".gitem")),cur=0,last=null;
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector("img");lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=im.alt}
+  function open(i){last=document.activeElement;show(i);lb.hidden=false;$("#lbClose").focus()}
+  function close(){lb.hidden=true;lbImg.src="";if(last)last.focus()}
+  items.forEach(function(b,i){b.onclick=function(){open(i)}});
+  $("#lbClose").onclick=close;$("#lbPrev").onclick=function(){show(cur-1)};$("#lbNext").onclick=function(){show(cur+1)};
+  lb.addEventListener("click",function(e){if(e.target===lb)close()});
+  document.addEventListener("keydown",function(e){if(lb.hidden)return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+
+  /* réservation */
+  var SL={midi:["11h45","12h00","12h15","12h30","12h45","13h00","13h15","13h30"],soir:["19h00","19h15","19h30","19h45","20h00","20h15","20h30","21h00"]};
+  var dEl=$("#r-date"),sEl=$("#r-service"),hEl=$("#r-heure"),note=$("#svcNote"),form=$("#resa");
+  var n=new Date();dEl.min=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");
+  function dayOf(v){if(!v)return null;var p=v.split("-");return new Date(+p[0],+p[1]-1,+p[2]).getDay()}
+  function fill(){
+    var s=sEl.value;hEl.innerHTML="";
+    if(!s){hEl.innerHTML='<option value="">Choisir un service d\'abord</option>';return}
+    hEl.innerHTML='<option value="">Choisir…</option>'+SL[s].map(function(h){return'<option>'+h+'</option>'}).join("");
+  }
+  function refresh(){
+    var d=dayOf(dEl.value),oM=sEl.querySelector('[value="midi"]'),oS=sEl.querySelector('[value="soir"]');
+    note.textContent="";oM.disabled=false;oS.disabled=false;
+    if(d===null)return;
+    if(d===0){oM.disabled=oS.disabled=true;sEl.value="";note.textContent="Le restaurant est fermé le dimanche. Choisissez une autre date."}
+    else if(d===5){note.textContent="Vendredi : service le midi et le soir."}
+    else{oS.disabled=true;if(sEl.value==="soir")sEl.value="";note.textContent="Ce jour-là, le service est uniquement le midi."}
+    fill();
+  }
+  dEl.onchange=refresh;sEl.onchange=fill;
+  function esc(s){return String(s).replace(/[<>&"]/g,function(c){return{"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})}
+  function frDate(v){var p=v.split("-"),d=new Date(+p[0],+p[1]-1,+p[2]);
+    return["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"][d.getDay()]+" "+d.getDate()+" "+["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"][d.getMonth()]+" "+d.getFullYear()}
+  form.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    [].forEach.call(form.querySelectorAll(".err"),function(e){e.remove()});
+    var f={date:dEl.value,service:sEl.value,heure:hEl.value,couverts:$("#r-couverts").value,nom:$("#r-nom").value.trim(),tel:$("#r-tel").value.trim(),msg:$("#r-msg").value.trim()};
+    var els=[dEl,sEl,hEl,$("#r-couverts"),$("#r-nom"),$("#r-tel")];
+    var bad=els.filter(function(e){return !e.value.trim()});
+    if(dayOf(f.date)===0&&bad.indexOf(dEl)<0)bad.unshift(dEl);
+    if(bad.length){var er=document.createElement("div");er.className="err";er.setAttribute("role","alert");er.textContent=bad[0]===dEl&&dayOf(f.date)===0?"Le restaurant est fermé le dimanche.":"Merci de compléter ce champ.";bad[0].parentNode.appendChild(er);bad[0].focus();return}
+    var sv=f.service==="soir"?"Dîner (soir)":"Déjeuner (midi)";
+    var txt="Demande de réservation · Au P'tit Sainghin\nDate : "+frDate(f.date)+"\nService : "+sv+"\nHeure : "+f.heure+"\nCouverts : "+f.couverts+"\nNom : "+f.nom+"\nTéléphone : "+f.tel+(f.msg?"\nMessage : "+f.msg:"");
+    var r=document.createElement("div");r.className="recap";
+    r.innerHTML='<h3>Votre demande est prête ✓</h3><p>Pour confirmer votre table, appelez le restaurant en gardant ce récapitulatif sous la main :</p><a class="phone" href="tel:+33320795239">03 20 79 52 39</a><dl>'+
+      '<dt>Date</dt><dd>'+esc(frDate(f.date))+'</dd><dt>Service</dt><dd>'+esc(sv)+'</dd><dt>Heure</dt><dd>'+esc(f.heure)+'</dd><dt>Couverts</dt><dd>'+esc(f.couverts)+'</dd><dt>Nom</dt><dd>'+esc(f.nom)+'</dd><dt>Téléphone</dt><dd>'+esc(f.tel)+'</dd>'+(f.msg?'<dt>Message</dt><dd>'+esc(f.msg)+'</dd>':'')+
+      '</dl><button type="button" class="btn btn-wine label copybtn" style="margin:0" data-copy="'+esc(txt)+'">Copier le récapitulatif</button>';
+    var row=form.querySelector(".submit-row");row.innerHTML="";row.appendChild(r);r.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+})();
+</script>
+</body>
+</html>
